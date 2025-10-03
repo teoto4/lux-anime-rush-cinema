@@ -1,0 +1,125 @@
+.header_navigation {
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    cursor: pointer;
+  }
+
+    .nav_list {
+        width: 50%;
+        padding: 0px;
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+
+        li {
+        font-size: var(--font-large);
+        cursor: pointer;
+
+        &:hover {
+            color: var(--nav-hover);
+        }
+        }
+    }
+    .nav_search {
+        width: 30%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: width 0.4s ease;
+        margin-right: 1%;
+
+        input {
+            width: 100%;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius);
+            border: none;
+            background: var(--card-bg);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            font-size: var(--font-normal);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            
+            &:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 8px var(--accent);
+            background: var(--card-bg);
+            }
+
+            &::placeholder {
+            color: gray;
+            opacity: 0.7;
+            font-style: italic;
+            }
+        }
+
+        &:focus-within {
+            width: 100%;
+        }
+    }
+
+
+  .nav_setting {
+    width: 16%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    .theme_switcher {
+        position: relative;
+        display: inline-block;
+        width: 50px;
+        height: 24px;
+        cursor: pointer;
+
+        input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--accent-dark-mode);
+            border-radius: 24px;
+            transition: 0.4s;
+
+            &::before {
+            content: '';
+            position: absolute;
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: var(--card-bg);
+            border-radius: 50%;
+            transition: 0.4s;
+            }
+        }
+
+        input:checked + .slider {
+            background-color: var(--accent-dark);
+        }
+
+        input:checked + .slider::before {
+            transform: translateX(26px);
+        }
+    }
+
+    .avatar {
+      width: 6rem;
+      height: 6rem;
+      border-radius: 50%;
+      object-fit: cover;
+      cursor: pointer;
+    }
+  }
+}

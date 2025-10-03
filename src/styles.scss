@@ -1,1 +1,94 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Anton:wght@400;700&family=Fira+Code&display=swap');
+
+/* Базовые переменные (общие для обеих тем) */
+:root {
+  --font-main: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Fira Code', 'Courier New', monospace;
+  --font-heading: 'Anton', sans-serif;
+
+  /* Цвета */
+  --accent: #bb86fc;
+  --accent-dark: #7200ff;
+  --border: #333;
+  --success: #00ff7f;
+  --error: #ff4444;
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(0,0,0,0.3);
+
+  /* Цвета для тем */
+  --bg-light: #f8f9fa;
+  --card-light: #ffffff;
+  --text-light: #333;
+
+  --bg-dark: #121212;
+  --card-dark: #1e1e1e;
+  --text-dark: #e0e0e0;
+  --accent-dark-mode: #9c27b0;
+
+  /* Размеры шрифтов — упрощённые */
+  --font-small: 0.875rem;   /* мелкий текст, подписи */
+  --font-normal: 1rem;      /* стандартный текст */
+  --font-medium: 1.25rem;   /* подзаголовки */
+  --font-large: 1.5rem;     /* h2 */
+  --font-xlarge: 2rem;      /* h1 */
+}
+
+/* Светлая тема */
+body {
+  --bg: var(--bg-light);
+  --card-bg: var(--card-light);
+  --text-main: var(--text-light);
+  --nav-hover: var(--accent-dark-mode);
+
+  background: var(--bg);
+  color: var(--text-main);
+}
+
+/* Тёмная тема */
+body.dark {
+  --bg: var(--bg-dark);
+  --card-bg: var(--card-dark);
+  --text-main: var(--text-dark);
+  --nav-hover: var(--accent-dark);
+
+  background: var(--bg);
+  color: var(--text-main);
+}
+
+/* Общие стили */
+body {
+  font-family: var(--font-main);
+  font-size: var(--font-normal);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: var(--font-xlarge);
+  color: var(--accent);
+  margin: 0.5em 0;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+  color: var(--accent);
+  margin: 0.5em 0;
+}
+
+h3 {
+  font-size: var(--font-medium);
+  margin: 0.5em 0;
+}
+
+p {
+  font-size: var(--font-normal);
+  margin: 0.5em 0;
+}
+
+small {
+  font-size: var(--font-small);
+  color: gray;
+}

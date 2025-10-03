@@ -1,0 +1,30 @@
+<nav class="header_navigation">
+  <svg (click)="goToHome()" class="logo" width="200px" height="100%" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00f5ff"/>
+        <stop offset="100%" stop-color="#a100ff"/>
+      </linearGradient>
+    </defs>
+    <text x="0" y="48" font-family="Arial Black" font-size="44px" fill="url(#neon)">LARC</text>
+  </svg>
+
+  <ul *ngIf="searchActive" class="nav_list">
+    <li (click)="goToCategory('movies')">Movies</li>
+    <li (click)="goToCategory('anime')">Anime</li>
+    <li (click)="goToCategory('series')">Series</li>
+  </ul>
+
+  <div class="nav_search">
+    <input (focus)="searchMode(false)" (blur)="searchMode(true)" type="text" placeholder="Search...">
+  </div>
+  <div class="nav_setting">
+
+    <label class="theme_switcher">
+      <input type="checkbox" (change)="toggleTheme()" />
+      <span class="slider"></span>
+    </label>
+
+    <img (click)="goToProfile()" class="avatar" src="/image/avatar.jpg" alt="avatar">
+  </div>
+</nav>
