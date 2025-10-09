@@ -22,7 +22,7 @@
   <div class="nav_setting">
 
     <label class="theme_switcher">
-      <input type="checkbox" (change)="toggleTheme()" />
+      <input type="checkbox" [checked]="isDark" (change)="toggleTheme()"/>
       <span class="slider"></span>
     </label>
     <select>

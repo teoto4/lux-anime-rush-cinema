@@ -5,6 +5,7 @@ import { CommonModule } from '@angular/common';
 import { CardComponent } from '../card/card.component';
 import { Observable, map, switchMap, startWith } from 'rxjs';
 
+
 @Component({
   selector: 'app-library',
   imports: [CommonModule, CardComponent],
@@ -19,6 +20,7 @@ export class LibraryComponent {
   filteredContent$!: Observable<Content[]>;
 
   ngOnInit(): void {
+    this.contentService.loadContent();
     // 1️⃣ Получаем категорию из query params
     this.category$ = this.route.queryParams.pipe(
       map(params => params['category'] || 'movies')

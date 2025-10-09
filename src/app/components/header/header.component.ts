@@ -10,17 +10,37 @@ import { Router } from '@angular/router';
 })
 export class HeaderComponent {
   searchActive = true;
+  isDark = true;
 
   constructor(private router: Router){}
+  
+    ngOnInit() {
+      const savedTheme = localStorage.getItem('theme');
 
+      if (savedTheme === 'light') {
+        document.body.classList.remove('dark');
+        this.isDark = false;
+      } else {
+        document.body.classList.add('dark');
+        this.isDark = true;
+      }
+    }
+
+    toggleTheme() {
+      this.isDark = !this.isDark;
+
+      if (this.isDark) {
+        document.body.classList.add('dark');
+        localStorage.setItem('theme', 'dark');
+      } else {
+        document.body.classList.remove('dark');
+        localStorage.setItem('theme', 'light');
+      }
+    }
  
 
   searchMode(active:boolean){
     this.searchActive = active;
-  }
-
-  toggleTheme(){
-    document.body.classList.toggle('dark');
   }
 
   goToProfile(){
