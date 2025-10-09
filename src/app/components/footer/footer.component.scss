@@ -1,0 +1,19 @@
+:host{
+    .footer_container{
+        width: 60%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .footer_container_info{
+
+        }
+        .footer_container_link{
+            display: flex;
+            flex-direction: column;
+            a{
+                cursor: pointer;
+            }
+        }
+    }
+}

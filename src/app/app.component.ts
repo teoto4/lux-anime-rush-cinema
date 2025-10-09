@@ -11,4 +11,8 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'lux-anime-rush-cinema';
+
+  ngOnInit() {
+    document.body.classList.add('dark');
+  }
 }

@@ -1,1 +1,23 @@
-<div>{{category}}</div>
+
+<div class="library_page">
+  <div class="library_grid">
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+    <app-card *ngFor="let item of filteredContent$ | async" [content]="item"></app-card>
+  </div>
+  <div class="library_filter">
+    <h3>Библиотека: {{ category$ | async | titlecase }}</h3>
+    <input type="text">
+    <input type="range">
+    <select name="select">
+        <option value="choise">selected</option>
+        <option value=""></option>
+        <option value=""></option>
+        <option value=""></option>
+    </select>
+    <button>Click</button>
+  </div>
+</div>

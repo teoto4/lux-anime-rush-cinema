@@ -1,12 +1,26 @@
 :host{
-    .new_update{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h2{
         margin-top: 5%;
+        color: var(--nav-hover);
+    }
+    .new_update{
         display: flex;
-        width: 100%;
+        width: 80%;
         justify-content: space-between;
-        flex-wrap: wrap;
+        gap: 30px;
         app-card{
+            cursor: pointer;
             width: 300px;
+            height: 500px;
+            transition: all 0.5s;
+            &:hover{
+                box-shadow: 0px 0px 15px var(--nav-hover);
+            }
         }
+        margin-bottom: 5%;
     }
 }

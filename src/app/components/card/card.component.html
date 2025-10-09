@@ -1,2 +1,8 @@
-<img src="{{poster}}" alt="{{title}}">
-<p>{{title}}</p>
+<div class="card_container" [routerLink]="['/content', content._id]" [state]="content">
+    <img src="{{content.image}}" alt="{{content.title}}">
+    <div class="title_container">
+        <p>{{content.title}}</p>
+        <p>5.0⭐</p>
+    </div>
+</div>
+

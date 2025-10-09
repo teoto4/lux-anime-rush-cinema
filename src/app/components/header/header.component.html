@@ -10,9 +10,10 @@
   </svg>
 
   <ul *ngIf="searchActive" class="nav_list">
-    <li (click)="goToCategory('movies')">Movies</li>
-    <li (click)="goToCategory('anime')">Anime</li>
-    <li (click)="goToCategory('series')">Series</li>
+    <li (click)="goToCategory('movies')">Фильмы</li>
+    <li (click)="goToCategory('cartoon')">Мультфильмы</li>
+    <li (click)="goToCategory('anime')">Аниме</li>
+    <li (click)="goToCategory('series')">Сериалы</li>
   </ul>
 
   <div class="nav_search">
@@ -24,6 +25,10 @@
       <input type="checkbox" (change)="toggleTheme()" />
       <span class="slider"></span>
     </label>
+    <select>
+      <option value="">EN</option>
+      <option value="">RU</option>
+    </select>
 
     <img (click)="goToProfile()" class="avatar" src="/image/avatar.jpg" alt="avatar">
   </div>

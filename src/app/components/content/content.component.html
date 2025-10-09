@@ -1,0 +1,69 @@
+<div class="content">
+  <div *ngIf="loading">
+    <p>Загрузка...</p>
+  </div>
+
+  <div *ngIf="!loading && error">
+    <p class="error">{{ error }}</p>
+  </div>
+  <section class="content_page">
+    <div class="content_page_main">
+      <img src="{{content?.image}}" alt="{{content?.title}}">
+      <div class="content_info">
+        <p>3.0⭐</p>
+      </div>
+      <div class="range_star">
+        <div class="raiting"></div>
+      </div>
+    </div>
+    <div class="content_page_description">
+      <p class="name_title">{{content?.title}}</p>
+      <p class="description">
+        AsdlsaldksaldksaldSADSA <br>
+        ASDSADSADAAAAAAAA <br>
+        SDSDADSADSADADAS <br>
+        asdsadasdsaqwewqezxczx <br>
+        zxdcasrdrjkhdsfkasjhdtgkolwesrhtoiuhjh
+      </p>
+      <ul>
+        <li>Жанр: {{content?.genre}}</li>
+        <li>Год: {{content?.year}}</li>
+        <li>Тип: {{content?.type}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="player_conteiner">
+    <h1>Тут будет плеер</h1>
+  </section>
+
+  <section class="comment_conteiner">
+    <h1>Место для комментов</h1>
+    <p>Name_user</p>
+    <input type="text">
+  </section>
+  
+</div>
+
+
+<!-- <div class="content-page">
+  <ng-container *ngIf="loading">
+    <p>Загрузка...</p>
+  </ng-container>
+
+  <ng-container *ngIf="!loading && error">
+    <p class="error">{{ error }}</p>
+  </ng-container>
+
+  <ng-container *ngIf="!loading && content">
+    <div class="content-details">
+      <img [src]="content.image" [alt]="content.title" class="content-image">
+      <div class="content-info">
+        <h2>{{ content.title }}</h2>
+        <p><strong>Жанр:</strong> {{ content.genre }}</p>
+        <p><strong>Год:</strong> {{ content.year }}</p>
+        <p><strong>Тип:</strong> {{ content.type }}</p>
+      </div>
+    </div>
+  </ng-container>
+</div> -->

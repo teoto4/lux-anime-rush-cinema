@@ -1,5 +1,14 @@
+<h2>Последние обновления</h2>
 <div class="new_update">
-    <app-card></app-card>
-    <app-card></app-card>
-    <app-card></app-card>
+    <app-card *ngFor="let item of latest$ | async" [content]="item"></app-card>
+</div>
+
+<h2>Самые рейтинговые</h2>
+<div class="new_update">
+    <app-card *ngFor="let item of movie$ | async" [content]="item"></app-card>
+</div>
+
+<h2>Аниме 2025</h2>
+<div class="new_update">
+    <app-card *ngFor="let item of anime$ | async" [content]="item"></app-card>
 </div>

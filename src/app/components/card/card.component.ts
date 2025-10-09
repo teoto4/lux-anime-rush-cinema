@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import { Content } from '../../services/content.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-card',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './card.component.html',
   styleUrl: './card.component.scss'
 })
 export class CardComponent {
-  poster:string = 'https://static.hdrezka.ac/i/2023/5/1/x39f9c13d537bme91u78m.jpeg';
-  title:string = 'Lord Of The Ring';
+  @Input() content!: Content;
 }
